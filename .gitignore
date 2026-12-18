@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+preview*.png
+preview*.jpg
+Pixel_Image_Editor_Submission.zip
